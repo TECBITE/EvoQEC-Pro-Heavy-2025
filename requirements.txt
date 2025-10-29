@@ -1,0 +1,20 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+streamlit==1.29.0
+numpy==1.26.0
+qutip==5.0.3
+qiskit==1.0.2
+qiskit-aer==0.13.3
+cirq==1.4.1
+stim==0.25.0
+dynamiqs==0.2.0  # GPU Lindblad; optional
+sqlalchemy==2.0.23
+pytest==7.4.3
+reportlab==4.0.7
+matplotlib==3.8.2
+torch==2.1.0
+cupy-cuda12x==12.3.0
+structlog==23.2.0
+pydantic==2.5.0
+tenacity==8.2.3
+redis==5.0.1
